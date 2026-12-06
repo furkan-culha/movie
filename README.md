@@ -1,71 +1,56 @@
- # Film Sitesi 
+# 🎬 Film Sitesi
 
-📌 Proje Açıklaması
-Bu proje, modern web teknolojileri kullanılarak geliştirilmiş tamamen responsive bir film izleme platformudur. Kullanıcı dostu arayüzü ve etkileşimli öğeleriyle öne çıkan bu platform, tüm cihaz boyutlarında sorunsuz çalışmaktadır.
+Modern web teknolojileriyle geliştirilmiş, tamamen responsive bir film keşif platformudur. Kullanıcılar farklı film kategorilerini inceleyebilir, yatay film galerilerinde gezinebilir ve arayüz temasını tercihlerine göre değiştirebilir.
 
-📷 Ekran Görüntüleri
+## 📸 Ekran Görüntüleri
 
-![](film.gif)
+![Film Sitesi](./film.gif)
 
+## 🚀 Özellikler
 
-✨ Öne Çıkan Özellikler 
-Tamamen Responsive Tasarım: Flexbox ve Grid kullanılarak oluşturuldu
+- 📱 Flexbox ve Grid ile responsive tasarım
+- 🌙 Karanlık ve aydınlık tema desteği
+- 🎞️ Popüler, gündemdeki ve yeni çıkan filmler
+- ↔️ Yatay kaydırılabilir film galerileri
+- 🎬 Film kartlarında etkileşimli detay butonları
+- 🧭 Navbar ve sabit sidebar navigasyonu
+- 👤 Kullanıcı profili alanı
+- 🎨 Film filtreleme seçenekleri
 
-Karanlık/Açık Mod: Kullanıcı tercihine göre tema değiştirme
+## 🛠️ Kullanılan Teknolojiler
 
-Film Kategorileri: Popüler, gündemdekiler ve yeni çıkanlar bölümleri
+| Teknoloji | Açıklama |
+|---|---|
+| HTML5 | Semantik sayfa yapısı |
+| CSS3 | Flexbox, Grid, animasyonlar ve Media Queries |
+| JavaScript | Dinamik içerik ve etkileşimler |
+| Bootstrap Icons | İkon desteği |
+| Google Fonts | Electrolize yazı tipi |
 
-Etkileşimli Film Listeleri: Yatay kaydırılabilir film galerileri
+## 📦 Kurulum ve Çalıştırma
 
-Dinamik Navigasyon: Kullanışlı menü ve sidebar yapısı
+Proje herhangi bir ek kurulum veya bağımlılık gerektirmez.
 
-🛠 Kullanılan Teknolojiler
-HTML5: Semantik yapı
-CSS3: Flexbox, Animasyonlar, Media Queries
+1. Proje dosyalarını bilgisayarına indir.
+2. Proje klasörünü aç.
+3. `index.html` dosyasını tarayıcıda çalıştır.
 
-JavaScript: Dinamik içerik yönetimi
+## 💻 Kullanım
 
-Bootstrap Icons: Modern ikon seti
-Google Fonts: Electrolize font ailesi
+- Ana sayfadan öne çıkan filmi ve film kategorilerini keşfedebilirsin.
+- Yatay galerilerde filmler arasında gezinebilirsin.
+- Film kartlarının üzerine gelerek detay seçeneklerini görüntüleyebilirsin.
+- Karanlık ve aydınlık tema arasında geçiş yapabilirsin.
+- Navbar ve sidebar üzerinden sayfada gezinebilirsin.
 
-📱 Responsive Yapı
-Proje 3 temel ekran boyutuna göre optimize edilmiştir:
+## 📱 Responsive Tasarım
 
-Masaüstü: 800px ve üzeri
+| Ekran Boyutu | Genişlik |
+|---|---|
+| Masaüstü | 800px ve üzeri |
+| Tablet | 500px – 799px |
+| Mobil | 499px ve altı |
 
-Tablet: 500px - 799px
+---
 
-Mobil: 499px ve altı
-
-🎬 Proje Bileşenleri
-
-1. Ana Sayfa
-   Fullscreen hero bölümü (Öne çıkan film)
-
-Film filtreleme seçeneği
-
-Kategorilere göre film listeleri
-
-2. Film Listeleri
-   Yatay kaydırılabilir film kartları
-
-Film üzerine gelince açılan detay butonları
-
-Sağ/sol kaydırma okları
-
-3. Kullanıcı Arayüzü
-   Sabit navbar (üst menü)
-
-Fixed sidebar (yan menü)
-
-Karanlık/aydınlık mod geçişi
-
-Kullanıcı profili alanı
-
-🚀 Kurulum ve Kullanım
-Proje dosyalarını bilgisayarınıza indirin
-
-index.html dosyasını herhangi bir tarayıcıda açın
-
-Hiçbir ek kurulum veya bağımlılık gerektirmez
-
+⭐ Projeyi beğendiysen GitHub üzerinden yıldız vermeyi unutma!
